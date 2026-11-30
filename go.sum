@@ -1,5 +1,5 @@
-code.cloudfoundry.org/credhub-cli v0.0.0-20261120165619-4af7cfa7be21 h1:oPXAJnTEF7gPQ+nmukh7wBVXik86Gh6etrucpL9ASEA=
-code.cloudfoundry.org/credhub-cli v0.0.0-20261120165619-4af7cfa7be21/go.mod h1:L9XXgA6KO5NiEIXabKDpk3jdwFmfD3JMhOslCgzNJL4=
+code.cloudfoundry.org/credhub-cli v0.0.0-20261123140128-302644006641 h1:p3LjEURwdLeJcJDccN+EmdmwQGLd+sTfi3rsFzU2DIs=
+code.cloudfoundry.org/credhub-cli v0.0.0-20261123140128-302644006641/go.mod h1:3cHcYF60IbjKVzTn80XVVenbBJ3SUHXOiZqCc//Argo=
 github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAwZ/2OOE=
 github.com/Masterminds/semver/v3 v3.5.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
 github.com/cloudfoundry/go-socks5 v0.0.0-20250423223041-4ad5fea42851 h1:oy59UYcspoP44ggE8DM3kjxl1+sTFd802bbZlBBhBMk=

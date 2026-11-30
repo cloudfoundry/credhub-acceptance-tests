@@ -1,4 +1,4 @@
-# code.cloudfoundry.org/credhub-cli v0.0.0-20261120165619-4af7cfa7be21
+# code.cloudfoundry.org/credhub-cli v0.0.0-20261123140128-302644006641
 ## explicit; go 1.26.11
 code.cloudfoundry.org/credhub-cli/credhub
 code.cloudfoundry.org/credhub-cli/credhub/auth

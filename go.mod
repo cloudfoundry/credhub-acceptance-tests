@@ -3,7 +3,7 @@ module github.com/cloudfoundry-incubator/credhub-acceptance-tests
 go 1.26.11
 
 require (
-	code.cloudfoundry.org/credhub-cli v0.0.0-20261120165619-4af7cfa7be21
+	code.cloudfoundry.org/credhub-cli v0.0.0-20261123140128-302644006641
 	github.com/google/uuid v1.6.0
 	github.com/hashicorp/go-version v1.9.0
 	github.com/onsi/ginkgo/v2 v2.34.0
